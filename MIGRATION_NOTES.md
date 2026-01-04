@@ -1,5 +1,25 @@
 # Migration Notes
 
+## Completed Tasks ✅
+
+### Initial Migration (January 4, 2026)
+- ✅ Migrated 39 blog posts from Squarespace export
+- ✅ Migrated 4 static pages (Apps listing, Mimi page, About, Privacy, Terms)
+- ✅ Downloaded and migrated 117 images from Squarespace CDN to local hosting (`static/images/`)
+- ✅ Set up PaperMod theme (local copy)
+- ✅ Configured Hugo permalinks (`/blog/YYYY/MM/DD/slug/`)
+- ✅ Created custom CSS for image sizing (max-height: 300px, horizontal layout)
+- ✅ Fixed Hugo summary rendering errors
+- ✅ Converted internal samgrover.studio links to relative URLs
+- ✅ Created Apps listing page at `/apps` with link to individual app pages
+- ✅ Initialized git repository and pushed to GitHub
+- ✅ Created migration scripts (convert_squarespace.py, migrate_images.py)
+
+**Repository Stats:**
+- Total size: 177MB
+- Images: 58MB (117 files)
+- GitHub limit headroom: ~83% remaining (well under 1GB recommendation)
+
 ## Photography Pages (Not Yet Migrated)
 
 The following photography-related pages were identified in the Squarespace export but have not been migrated to the Hugo site yet. This document preserves their structure information for future migration.
@@ -28,11 +48,7 @@ The following photography-related pages were identified in the Squarespace expor
 
 ### Other Pages Not Migrated
 
-6. **Apps** (`/apps-main`)
-   - Note: This appears to be a parent page for the apps section
-   - The Mimi Uploader page (`/apps/mimi`) was migrated as `/apps`
-
-7. **Buy a print** (`/prints-for-sale`)
+6. **Buy a print** (`/prints-for-sale`)
    - Type: E-commerce or information page
    - May be related to photography galleries
 
@@ -52,27 +68,6 @@ Based on the analysis of the original site, the navigation menu included:
 ```
 
 ## Future Migration Tasks
-
-### Priority: Asset Migration (IMMEDIATE)
-
-**⚠️ Critical: All images are currently hosted on Squarespace CDN and must be migrated locally**
-
-1. **Download all images from Squarespace**
-   - Scan all markdown files for `images.squarespace-cdn.com` URLs
-   - Download images preserving meaningful names where possible
-   - Store in Hugo's `static/images/` directory (organized by content type)
-   - Create mapping of old URLs to new local paths
-
-2. **Update image references**
-   - Replace all Squarespace CDN URLs with local Hugo paths
-   - Update references in all blog posts
-   - Update references in all static pages (especially `/apps/mimi`)
-   - Verify all images load correctly
-
-3. **Image optimization**
-   - Consider image optimization for static site hosting
-   - Leverage Hugo's image processing features if needed
-   - Ensure responsive images for different screen sizes
 
 ### When ready to migrate photography pages:
 
@@ -102,15 +97,15 @@ Based on the analysis of the original site, the navigation menu included:
 
 **Migrated:**
 - 39 blog posts (preserved at `/blog/YYYY/MM/DD/slug/` structure)
-- 4 static pages:
-  - `/apps` - Mimi Uploader product page
+- 5 static pages:
+  - `/apps` - Apps listing page
+  - `/apps/mimi` - Mimi Uploader product page
   - `/about` - About page
   - `/apps/mimi/mimi-privacy-policy` - Privacy Policy
   - `/apps/mimi/mimi-terms` - Terms of Service
 
 **Not migrated (photography-related):**
 - 5 photography pages (galleries/portfolios)
-- 1 supporting page (apps parent)
 - 1 e-commerce page (prints)
 
 **Total items in export:**
