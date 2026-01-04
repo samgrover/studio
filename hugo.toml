@@ -1,0 +1,35 @@
+baseURL = 'https://samgrover.studio'
+languageCode = 'en-us'
+title = 'Sam Grover Studio'
+theme = 'PaperMod'
+
+# Summary configuration to prevent rendering errors with image-heavy posts
+summaryLength = 50
+hasCJKLanguage = false
+
+[permalinks]
+  blog = '/blog/:year/:month/:day/:slug/'
+
+[menu]
+  [[menu.main]]
+    name = "Apps"
+    url = "/apps"
+    weight = 1
+
+  [[menu.main]]
+    name = "Studio Blog"
+    url = "/blog"
+    weight = 2
+
+  [[menu.main]]
+    name = "About"
+    url = "/about"
+    weight = 3
+
+[params]
+  author = "Sam Grover"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true

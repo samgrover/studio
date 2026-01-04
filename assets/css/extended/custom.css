@@ -1,0 +1,21 @@
+/* Custom CSS for Sam Grover Studio */
+
+/* Limit image heights to 300px max on pages and posts */
+.post-content img,
+.page-content img,
+article img {
+    max-height: 300px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* Remove extra margin from last image in a row */
+.post-content img:last-child,
+.page-content img:last-child {
+    margin-right: 0;
+}

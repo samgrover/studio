@@ -1,0 +1,7 @@
+---
+title: "A plane lands at Jackson Hole Airport. 17th September, 2019."
+date: "2019-09-25 02:14:04"
+author: "samgrover@gmail.com"
+---
+
+![](/images/20190917-L1004512.jpg)
