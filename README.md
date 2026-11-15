@@ -4,17 +4,31 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 
 ## Migration Status
 
-**Completed:** January 4, 2026
+**Goal:** Go live on the Hugo site well before the Squarespace renewal on **January 15, 2027**, ideally within a few weeks of November 15, 2026.
+
+| Phase | Status |
+|---|---|
+| Blog posts and static pages | ✓ Done (January 4, 2026) |
+| Images moved off Squarespace CDN | ✓ Done (January 4, 2026) |
+| Photography pages | Not started (next up) |
+| Theme styling | Mostly PaperMod defaults |
+| Hosting / deployment | Not set up |
+| DNS cutover | Not done; domain still points to Squarespace |
+
+The January 4, 2026 export is still current: no content has been added on Squarespace since then.
 
 ### What's Been Migrated
 
 ✓ **39 blog posts** - All blog content with preserved URL structure (`/blog/YYYY/MM/DD/slug/`)
 
-✓ **4 static pages:**
-- `/apps` - Mimi Uploader product page
+✓ **5 static pages:**
+- `/apps` - Apps listing page
+- `/apps/mimi` - Mimi Uploader product page
 - `/about` - About page
 - `/apps/mimi/mimi-privacy-policy` - Privacy Policy
 - `/apps/mimi/mimi-terms` - Terms of Service
+
+✓ **117 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
 
 ### What's Not Migrated (Yet)
 
@@ -31,12 +45,16 @@ Photography-related pages are documented in `MIGRATION_NOTES.md` but not yet mig
 ```
 content/
 ├── blog/              # Blog posts (39 markdown files)
-├── apps.md            # Mimi Uploader page
+├── apps.md            # Apps listing page
 ├── about.md           # About page
 └── apps/
+    ├── mimi.md        # Mimi Uploader product page
     └── mimi/
         ├── mimi-privacy-policy.md
         └── mimi-terms.md
+static/images/         # Images downloaded from Squarespace
+assets/css/extended/   # Custom CSS on top of PaperMod
+themes/PaperMod/       # Local copy of the theme
 ```
 
 ## Development
@@ -56,7 +74,7 @@ Static files will be generated in `public/` directory.
 ## Configuration
 
 - **Config file:** `hugo.toml`
-- **Theme:** PaperMod (installed in `themes/PaperMod/`)
+- **Theme:** PaperMod (local copy in `themes/PaperMod/`)
 - **Permalink structure:** Blog posts use `/blog/:year/:month/:day/:slug/` pattern
 
 ## Migration Tools
@@ -67,20 +85,23 @@ Static files will be generated in `public/` directory.
 - Generates Hugo front matter
 - Creates proper directory structure
 
+**Image script:** `migrate_images.py`
+- Downloads Squarespace CDN images referenced in content into `static/images/`
+- Rewrites the references to local paths
+
 **Source data:** `Squarespace-Wordpress-Export-01-04-2026.xml`
 
 **Migration notes:** `MIGRATION_NOTES.md` - Details on unmigrated pages and future tasks
 
 ## Next Steps
 
+- [ ] Migrate photography pages
 - [ ] Customize theme styling to match brand
-- [ ] Migrate photography pages when ready
 - [ ] Set up deployment (Netlify/Cloudflare Pages/GitHub Pages)
-- [ ] Configure domain DNS
-- [ ] Download and optimize images from Squarespace CDN
+- [ ] Configure domain DNS (currently points to Squarespace)
+- [ ] Cancel Squarespace before the January 15, 2027 renewal, once the new site is live
 
 ## Notes
 
-- Theme and CSS are using defaults - customization planned for later
 - All original URLs are preserved to avoid breaking existing links
-- Images currently reference Squarespace CDN URLs
+- Theme and CSS are mostly defaults; customization planned

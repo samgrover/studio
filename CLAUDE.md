@@ -1,0 +1,37 @@
+# CLAUDE.md
+
+<!-- catalog: Hugo static site for samgrover.studio, being migrated off Squarespace (blog done; photography pages, hosting, and DNS pending). -->
+
+Hugo static site for samgrover.studio, migrated from Squarespace. See `README.md` for status and `MIGRATION_NOTES.md` for details on what remains.
+
+## Deadline
+
+Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo site well before then (target: a few weeks after November 15, 2026). Cancel Squarespace only after DNS has moved and the new site is verified.
+
+## Current state (as of 2026-11-15)
+
+- Done: 39 blog posts, 5 static pages, 117 images in `static/images/`.
+- Next: photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale).
+- Then: theme styling, hosting/deployment, DNS cutover.
+- `samgrover.studio` DNS still points to Squarespace.
+- The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
+
+## Layout
+
+- `hugo.toml` - site config, menu, and permalinks (`/blog/:year/:month/:day/:slug/`).
+- `content/` - Markdown content. `apps.md` is the apps listing; `apps/mimi.md` is the Mimi page.
+- `static/images/` - images downloaded from Squarespace.
+- `assets/css/extended/custom.css` - custom CSS layered on PaperMod.
+- `layouts/` - empty; put template overrides here rather than editing the theme.
+- `themes/PaperMod/` - local copy of the theme, committed to the repo.
+- `Squarespace-Wordpress-Export-01-04-2026.xml` - source export.
+- `convert_squarespace.py` - converts the export to Hugo Markdown (skips photography pages).
+- `migrate_images.py` - downloads Squarespace CDN images and rewrites references.
+
+## Working here
+
+- Build: `hugo` (output in `public/`, which is gitignored). Preview: `hugo server`.
+- Keep original Squarespace URLs working; existing links must not break.
+- Prefer overrides in `layouts/` and `assets/` over editing `themes/PaperMod/` directly.
+- Keep `README.md`, `MIGRATION_NOTES.md`, and this file updated as migration phases complete.
+- Repo: `github.com/samgrover/studio`. Images count toward repo size, so keep an eye on it when adding galleries (177 MB as of January 2026).
