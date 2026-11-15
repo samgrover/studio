@@ -22,7 +22,7 @@
 
 ## Photography Pages (Not Migrating Here)
 
-**Decided November 15, 2026:** these pages will not be migrated to this site. They will move to Sam's personal site instead (`~/Projects/samgroverdotcom`, tracked in its CLAUDE.md under "Photography pages from samgrover.studio"). Their images are only on the Squarespace CDN, so save them before the January 15, 2027 renewal lapses.
+**Decided November 15, 2026:** these pages will not be migrated to this site. The Black and White and Color pages will move to Sam's personal site instead (`~/Projects/samgroverdotcom`, tracked in its CLAUDE.md under "Photography pages from samgrover.studio"). All 118 of their photos are already on Flickr, so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays are not being migrated.
 
 The structure information below is kept for reference. Note that the Vania Vananina page actually lives at `/makers/vania-vananina`.
 

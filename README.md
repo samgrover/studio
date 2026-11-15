@@ -95,7 +95,6 @@ Static files will be generated in `public/` directory.
 
 ## Next Steps
 
-- [ ] Save the photography page images from the Squarespace CDN before the renewal lapses (for the move to samgrover.com)
 - [ ] Customize theme styling to match brand
 - [ ] Set up deployment (Netlify/Cloudflare Pages/GitHub Pages)
 - [ ] Configure domain DNS (currently points to Squarespace)

@@ -12,7 +12,7 @@ Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo s
 
 - Done: 39 blog posts, 5 static pages, 117 images in `static/images/`.
 - Next: theme styling, hosting/deployment, DNS cutover.
-- Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. Their images exist only on the Squarespace CDN, so make sure they're saved before cancelling Squarespace.
+- Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. All 118 B&W and Color photos are already on Flickr (matched 2026-11-15), so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays images are not being migrated.
 - `samgrover.studio` DNS still points to Squarespace.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
 
