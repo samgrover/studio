@@ -20,9 +20,11 @@
 - Images: 58MB (117 files)
 - GitHub limit headroom: ~83% remaining (well under 1GB recommendation)
 
-## Photography Pages (Not Yet Migrated)
+## Photography Pages (Not Migrating Here)
 
-The following photography-related pages were identified in the Squarespace export but have not been migrated to the Hugo site yet. This document preserves their structure information for future migration.
+**Decided November 15, 2026:** these pages will not be migrated to this site. They will move to Sam's personal site instead (`~/Projects/samgroverdotcom`, tracked in its CLAUDE.md under "Photography pages from samgrover.studio"). Their images are only on the Squarespace CDN, so save them before the January 15, 2027 renewal lapses.
+
+The structure information below is kept for reference. Note that the Vania Vananina page actually lives at `/makers/vania-vananina`.
 
 ### Pages Identified
 

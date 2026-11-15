@@ -10,7 +10,7 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 |---|---|
 | Blog posts and static pages | ✓ Done (January 4, 2026) |
 | Images moved off Squarespace CDN | ✓ Done (January 4, 2026) |
-| Photography pages | Not started (next up) |
+| Photography pages | Not migrating here; moving to samgrover.com |
 | Theme styling | Mostly PaperMod defaults |
 | Hosting / deployment | Not set up |
 | DNS cutover | Not done; domain still points to Squarespace |
@@ -30,14 +30,14 @@ The January 4, 2026 export is still current: no content has been added on Square
 
 ✓ **117 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
 
-### What's Not Migrated (Yet)
+### Not Migrating to This Site
 
-Photography-related pages are documented in `MIGRATION_NOTES.md` but not yet migrated:
+The photography pages will move to Sam's personal site (samgrover.com) instead of this one (decided November 15, 2026). Details are in `MIGRATION_NOTES.md`:
 - `/black-and-white` - B&W street photography
 - `/color` - Color street photography
 - `/photo-essays` - Photo essay collection
-- `/vania-vananina` - Special collection
-- `/makers-of-color` - Special collection
+- `/makers/vania-vananina` - Photo essay
+- `/makers-of-color` - Photo project index
 - `/prints-for-sale` - Print sales page
 
 ## Site Structure
@@ -95,7 +95,7 @@ Static files will be generated in `public/` directory.
 
 ## Next Steps
 
-- [ ] Migrate photography pages
+- [ ] Save the photography page images from the Squarespace CDN before the renewal lapses (for the move to samgrover.com)
 - [ ] Customize theme styling to match brand
 - [ ] Set up deployment (Netlify/Cloudflare Pages/GitHub Pages)
 - [ ] Configure domain DNS (currently points to Squarespace)

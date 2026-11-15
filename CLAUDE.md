@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-<!-- catalog: Hugo static site for samgrover.studio, being migrated off Squarespace (blog done; photography pages, hosting, and DNS pending). -->
+<!-- catalog: Hugo static site for samgrover.studio, being migrated off Squarespace (blog done; styling, hosting, and DNS pending). -->
 
 Hugo static site for samgrover.studio, migrated from Squarespace. See `README.md` for status and `MIGRATION_NOTES.md` for details on what remains.
 
@@ -11,8 +11,8 @@ Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo s
 ## Current state (as of 2026-11-15)
 
 - Done: 39 blog posts, 5 static pages, 117 images in `static/images/`.
-- Next: photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale).
-- Then: theme styling, hosting/deployment, DNS cutover.
+- Next: theme styling, hosting/deployment, DNS cutover.
+- Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. Their images exist only on the Squarespace CDN, so make sure they're saved before cancelling Squarespace.
 - `samgrover.studio` DNS still points to Squarespace.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
 
