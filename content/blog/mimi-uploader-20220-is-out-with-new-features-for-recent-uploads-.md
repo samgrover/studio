@@ -1,6 +1,7 @@
 ---
 title: "Mimi Uploader 2022.0 is out with new features for Recent Uploads 🎉"
 date: "2022-06-16 23:14:18"
+url: "/blog/2022/6/16/mimi-uploader-20220-is-out-with-new-features-for-recent-uploads-/"
 author: "samgrover@gmail.com"
 ---
 

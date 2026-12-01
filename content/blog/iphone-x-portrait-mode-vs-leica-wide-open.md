@@ -1,6 +1,7 @@
 ---
 title: "iPhone X Portrait Mode vs Leica Wide Open"
 date: "2017-12-12 20:47:44"
+url: "/blog/2017/12/12/iphone-x-portrait-mode-vs-leica-wide-open/"
 author: "samgrover@gmail.com"
 ---
 

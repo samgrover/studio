@@ -1,6 +1,7 @@
 ---
 title: "Out And About 1"
 date: "2018-01-14 16:41:53"
+url: "/blog/2018/1/14/out-and-about-1/"
 author: "samgrover@gmail.com"
 categories:
   - "Out and About"

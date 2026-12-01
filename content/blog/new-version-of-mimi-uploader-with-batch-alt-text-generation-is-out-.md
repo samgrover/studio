@@ -1,6 +1,7 @@
 ---
 title: "New version of Mimi Uploader with batch alt-text generation is out 🎉"
 date: "2024-10-09 14:46:57"
+url: "/blog/2024/10/9/new-version-of-mimi-uploader-with-batch-alt-text-generation-is-out-/"
 author: "samgrover@gmail.com"
 ---
 

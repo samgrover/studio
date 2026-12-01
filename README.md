@@ -12,14 +12,15 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 | Images moved off Squarespace CDN | ✓ Done (January 4, 2026) |
 | Photography pages | Not migrating here; moving to samgrover.com |
 | Theme styling | Mostly PaperMod defaults |
-| Hosting / deployment | ✓ Done (December 1, 2026): GitHub Pages via Actions; previews at samgrover.com/studio/ until DNS moves |
-| DNS cutover | Not done; domain still points to Squarespace |
+| Hosting / deployment | ✓ Done (December 1, 2026): GitHub Pages via Actions; every push to `main` deploys |
+| DNS cutover | ✓ Done (December 1, 2026): DNS at Hover points to GitHub Pages; HTTPS enforced |
+| Cancel Squarespace | Not done; must happen before January 15, 2027 |
 
 The January 4, 2026 export is still current: no content has been added on Squarespace since then.
 
 ### What's Been Migrated
 
-✓ **39 blog posts** - All blog content with preserved URL structure (`/blog/YYYY/MM/DD/slug/`)
+✓ **41 blog posts** - Every published post, each at its exact original Squarespace URL (set with `url:` in front matter, e.g. `/blog/2017/12/6/a-roll-of-film/`)
 
 ✓ **5 static pages:**
 - `/apps` - Apps listing page

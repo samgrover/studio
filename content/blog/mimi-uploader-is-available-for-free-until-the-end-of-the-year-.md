@@ -1,6 +1,7 @@
 ---
 title: "Mimi Uploader is available for free 🎉"
 date: "2024-10-19 15:13:46"
+url: "/blog/2024/10/18/mimi-uploader-is-available-for-free-until-the-end-of-the-year-/"
 author: "samgrover@gmail.com"
 ---
 

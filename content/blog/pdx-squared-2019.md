@@ -1,6 +1,7 @@
 ---
 title: "PDX Squared 2019"
 date: "2019-07-23 18:50:49"
+url: "/blog/2019/7/23/pdx-squared-2019/"
 author: "samgrover@gmail.com"
 ---
 

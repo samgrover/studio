@@ -1,6 +1,7 @@
 ---
 title: "Mimi Uploader now lets you switch your blog"
 date: "2020-10-10 00:01:34"
+url: "/blog/2020/10/9/mimi-uploader-now-lets-you-switch-your-blog/"
 author: "samgrover@gmail.com"
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "A Roll of Film"
 date: "2017-12-07 03:53:25"
+url: "/blog/2017/12/6/a-roll-of-film/"
 author: "samgrover@gmail.com"
 ---
 

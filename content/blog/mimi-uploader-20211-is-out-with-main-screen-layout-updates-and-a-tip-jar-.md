@@ -1,6 +1,7 @@
 ---
 title: "Mimi Uploader 2021.1 is out with main screen layout updates and a tip jar 🎉"
 date: "2021-06-21 18:28:33"
+url: "/blog/2021/6/21/mimi-uploader-20211-is-out-with-main-screen-layout-updates-and-a-tip-jar-/"
 author: "samgrover@gmail.com"
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "A new version of Mimi Uploader is out with support for Photo Collections 🎉"
 date: "2024-12-31 15:54:10"
+url: "/blog/2024/12/31/a-new-version-of-mimi-uploader-is-out-with-support-for-photo-collections-/"
 author: "samgrover@gmail.com"
 ---
 

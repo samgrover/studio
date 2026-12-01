@@ -3,7 +3,7 @@
 ## Completed Tasks ✅
 
 ### Initial Migration (January 4, 2026)
-- ✅ Migrated 39 blog posts from Squarespace export
+- ✅ Migrated 39 blog posts from Squarespace export (December 1, 2026: two more restored that had been overwritten by a slug collision, for 41 published posts; the one draft, "Out And About 2", was not migrated)
 - ✅ Migrated 4 static pages (Apps listing, Mimi page, About, Privacy, Terms)
 - ✅ Downloaded and migrated 108 images (117 references) from Squarespace CDN to local hosting (`static/images/`)
 - ✅ Set up PaperMod theme (local copy)
@@ -98,7 +98,7 @@ Based on the analysis of the original site, the navigation menu included:
 ## Content Statistics
 
 **Migrated:**
-- 39 blog posts (preserved at `/blog/YYYY/MM/DD/slug/` structure)
+- 41 blog posts, each at its exact Squarespace URL via `url:` front matter (Squarespace used unpadded month/day, e.g. `/blog/2017/12/6/...`)
 - 5 static pages:
   - `/apps` - Apps listing page
   - `/apps/mimi` - Mimi Uploader product page

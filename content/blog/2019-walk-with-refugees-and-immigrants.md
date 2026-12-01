@@ -1,6 +1,7 @@
 ---
 title: "2019 Walk with Refugees and Immigrants"
 date: "2019-07-24 15:16:00"
+url: "/blog/2019/7/24/2019-walk-with-refugees-and-immigrants/"
 author: "samgrover@gmail.com"
 ---
 

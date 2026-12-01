@@ -1,6 +1,7 @@
 ---
 title: "Mimi Uploader Enters the Future"
 date: "2024-01-01 17:42:59"
+url: "/blog/2024/1/1/mimi-uploader-enters-the-future/"
 author: "samgrover@gmail.com"
 ---
 

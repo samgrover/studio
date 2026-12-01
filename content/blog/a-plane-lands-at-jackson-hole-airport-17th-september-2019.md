@@ -1,6 +1,7 @@
 ---
 title: "A plane lands at Jackson Hole Airport. 17th September, 2019."
 date: "2019-09-25 02:14:04"
+url: "/blog/2019/9/24/a-plane-lands-at-jackson-hole-airport-17th-september-2019/"
 author: "samgrover@gmail.com"
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "You can now become a Mimi Uploader Supporter via an ongoing in-app subscription 🙏"
 date: "2023-12-21 21:47:28"
+url: "/blog/2023/12/21/you-can-now-become-a-mimi-uploader-supporter-via-an-ongoing-in-app-subscription-/"
 author: "samgrover@gmail.com"
 ---
 
