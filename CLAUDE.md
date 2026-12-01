@@ -10,7 +10,8 @@ Hugo static site for samgrover.studio, migrated from Squarespace (migration fini
 - Live: samgrover.studio is served from GitHub Pages with HTTPS (DNS at Hover moved 2026-12-01; Fastmail email records left unchanged).
 - Squarespace: cancelled by Sam on 2026-12-01, after the live site was verified (all 41 old post URLs load). The account ends 2027-01-15; nothing on samgrover.studio or samgrover.com loads files from Squarespace.
 - Known gap: the old feed URL `/blog?format=rss` can't be served on GitHub Pages (query strings are ignored); the feed is now `/blog/index.xml`.
-- Next: theme styling. The site has no favicon yet (PaperMod's favicon links 404).
+- Next: theme styling.
+- Favicon (added 2026-12-01): the Squarespace-era logo. Source is `archive/logo_square.png` (332 px); `static/favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png` and `apple-touch-icon.png` are generated from it. Regenerate all four if the logo changes. PaperMod also links `safari-pinned-tab.svg`, which doesn't exist (it would need a single-colour vector version of the logo).
 - Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. All 118 B&W and Color photos are already on Flickr (matched 2026-11-15), so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays images are not being migrated.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
 
