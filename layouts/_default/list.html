@@ -1,0 +1,50 @@
+{{- /*
+  List pages (home page, /blog/, tag pages): each post in full, as on the old
+  Squarespace site, rather than PaperMod's summary cards. Page size is set by
+  `pagination.pagerSize` in hugo.toml.
+  Replaces themes/PaperMod/layouts/_default/list.html; PaperMod's profile mode
+  and home-info box are not supported here (the site uses neither).
+*/ -}}
+{{- define "main" }}
+
+{{- /* Only tag and category pages get a heading; the blog list has none, as before. */ -}}
+{{- with .Data.Term }}
+<header class="page-header">
+  <h1>{{ $.Title }}</h1>
+</header>
+{{- end }}
+
+{{- $pages := union .RegularPages .Sections }}
+{{- if .IsHome }}
+{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" }}
+{{- end }}
+
+{{- $paginator := .Paginate $pages }}
+
+{{- range $paginator.Pages }}
+<article class="post-full">
+  <header class="post-header">
+    <h2 class="post-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+    {{- if not (.Param "hideMeta") }}
+    <div class="post-meta">{{ partial "post_meta.html" . }}</div>
+    {{- end }}
+  </header>
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+</article>
+{{- end }}
+
+{{- if gt $paginator.TotalPages 1 }}
+<nav class="pagination" aria-label="More posts">
+  {{- with $paginator.Prev }}
+  <a class="prev" href="{{ .URL | absURL }}">← Newer posts</a>
+  {{- end }}
+  {{- with $paginator.Next }}
+  <a class="next" href="{{ .URL | absURL }}">Older posts →</a>
+  {{- end }}
+</nav>
+{{- end }}
+
+{{- end }}{{- /* end main */ -}}

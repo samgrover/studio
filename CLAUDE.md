@@ -23,6 +23,7 @@ Hugo static site for samgrover.studio, migrated from Squarespace (migration fini
 - `static/images/` - images downloaded from Squarespace.
 - `assets/css/extended/studio.css` - the site design (started 2026-12-01), modelled on the old Squarespace site: fixed left sidebar with logo, two link groups, copyright and social icons, beside a 640px text column; Squarespace's colours; light mode only. `custom.css` holds the older image-sizing rules.
 - `layouts/partials/header.html` - the sidebar (replaces PaperMod's top bar). Its two link groups are `menu.main` and `menu.secondary` in `hugo.toml`; social links are `params.socialIcons`.
+- `layouts/_default/list.html` - list pages (home, `/blog/`, tags) show each post in full, five per page (`pagination.pagerSize` in `hugo.toml`), with "Newer posts" / "Older posts" links. Replaces PaperMod's summary cards.
 - `layouts/partials/post_meta.html` - shows the date only (PaperMod's version also showed the author, which is an email address in migrated posts).
 - `static/logo.png` - the site logo, also the favicon source.
 - `static/fonts/` - self-hosted Figtree (SIL OFL, licence in `OFL.txt`), standing in for the old site's Proxima Nova, which was licensed through Squarespace.

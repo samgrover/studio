@@ -12,6 +12,10 @@ timeZone = 'America/Los_Angeles'
 summaryLength = 50
 hasCJKLanguage = false
 
+# List pages (home, /blog/) show five posts per page, each in full.
+[pagination]
+  pagerSize = 5
+
 [permalinks]
   blog = '/blog/:year/:month/:day/:slug/'
 
