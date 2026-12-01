@@ -1,6 +1,6 @@
 ---
 title: "Panoramas at Zumwalt Prairie"
-date: "2018-10-16 18:00:38"
+date: "2018-10-16T11:00:38-07:00"
 url: "/blog/2018/10/16/panoramas-at-zumwalt-prairie/"
 author: "samgrover@gmail.com"
 ---

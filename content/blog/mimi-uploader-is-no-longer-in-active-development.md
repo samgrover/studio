@@ -1,6 +1,6 @@
 ---
 title: "Mimi Uploader is no longer in active development"
-date: "2025-03-29 17:54:20"
+date: "2025-03-29T10:54:20-07:00"
 url: "/blog/2025/3/29/mimi-uploader-is-no-longer-in-active-development/"
 author: "samgrover@gmail.com"
 ---

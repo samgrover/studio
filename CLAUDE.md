@@ -10,8 +10,8 @@ Hugo static site for samgrover.studio, migrated from Squarespace (migration fini
 - Live: samgrover.studio is served from GitHub Pages with HTTPS (DNS at Hover moved 2026-12-01; Fastmail email records left unchanged).
 - Squarespace: cancelled by Sam on 2026-12-01, after the live site was verified (all 41 old post URLs load). The account ends 2027-01-15; nothing on samgrover.studio or samgrover.com loads files from Squarespace.
 - Known gap: the old feed URL `/blog?format=rss` can't be served on GitHub Pages (query strings are ignored); the feed is now `/blog/index.xml`.
-- Next: theme styling.
-- Favicon (added 2026-12-01): the Squarespace-era logo. Source is `archive/logo_square.png` (332 px), which Sam also wants used as the site logo in the new design (said 2026-12-01; move it out of `archive/` then); `static/favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png` and `apple-touch-icon.png` are generated from it. Regenerate all four if the logo changes. PaperMod also links `safari-pinned-tab.svg`, which doesn't exist (it would need a single-colour vector version of the logo).
+- Styling: first pass done 2026-12-01 (see `studio.css` under Layout). Post dates are stored in Pacific time with an offset (e.g. `2017-12-06T19:53:25-08:00`) so they display as they did on Squarespace and match the dates in the old URLs.
+- Favicon (added 2026-12-01): the Squarespace-era logo. Source is `static/logo.png` (332 px), which is also the sidebar logo; `static/favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png` and `apple-touch-icon.png` are generated from it. Regenerate all four if the logo changes. PaperMod also links `safari-pinned-tab.svg`, which doesn't exist (it would need a single-colour vector version of the logo).
 - Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. All 118 B&W and Color photos are already on Flickr (matched 2026-11-15), so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays images are not being migrated.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
 
@@ -21,8 +21,11 @@ Hugo static site for samgrover.studio, migrated from Squarespace (migration fini
 - Every migrated post has a `url:` field holding its exact Squarespace path, which uses unpadded month and day (`/blog/2017/12/6/a-roll-of-film/`). Don't remove these; they keep old links working. Link between posts using those paths.
 - `content/` - Markdown content. `apps.md` is the apps listing; `apps/mimi.md` is the Mimi page.
 - `static/images/` - images downloaded from Squarespace.
-- `assets/css/extended/custom.css` - custom CSS layered on PaperMod.
-- `layouts/` - empty; put template overrides here rather than editing the theme.
+- `assets/css/extended/studio.css` - the site design (started 2026-12-01), modelled on the old Squarespace site: fixed left sidebar with logo, two link groups, copyright and social icons, beside a 640px text column; Squarespace's colours; light mode only. `custom.css` holds the older image-sizing rules.
+- `layouts/partials/header.html` - the sidebar (replaces PaperMod's top bar). Its two link groups are `menu.main` and `menu.secondary` in `hugo.toml`; social links are `params.socialIcons`.
+- `layouts/partials/post_meta.html` - shows the date only (PaperMod's version also showed the author, which is an email address in migrated posts).
+- `static/logo.png` - the site logo, also the favicon source.
+- `static/fonts/` - self-hosted Figtree (SIL OFL, licence in `OFL.txt`), standing in for the old site's Proxima Nova, which was licensed through Squarespace.
 - `themes/PaperMod/` - local copy of the theme, committed to the repo.
 - `Squarespace-Wordpress-Export-01-04-2026.xml` - source export.
 - `archive/` - text of pages not published here, saved as Markdown: `vania-vananina.md` and `makers-of-color.md` (photo placeholders mark where each photo appeared, with its original filename). Sam has the Vania Vananina photos himself (2026-12-01).

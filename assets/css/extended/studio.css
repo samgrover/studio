@@ -1,0 +1,315 @@
+/*
+ * Sam Grover Studio design, layered on PaperMod.
+ * Modelled on the old Squarespace site: a fixed left sidebar (logo, links,
+ * copyright, social icons) beside a single 640px text column.
+ * Values in comments marked "old" were measured from samgrover.squarespace.com.
+ */
+
+/* Figtree stands in for Proxima Nova (old), which was licensed through Squarespace.
+   Self-hosted variable fonts; licence in static/fonts/OFL.txt. */
+@font-face {
+    font-family: "Figtree";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/fonts/figtree-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Figtree";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/fonts/figtree-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "Figtree";
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/fonts/figtree-italic-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Figtree";
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/fonts/figtree-italic-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Colours (old site values). */
+:root {
+    --studio-text: #4a4a4a;      /* body text */
+    --studio-heading: #121212;   /* titles */
+    --studio-muted: #919191;     /* dates */
+    --studio-nav: #a3a3a3;       /* sidebar links */
+    --studio-nav-current: #1f1f1f;
+    --studio-link: #020080;      /* links in text */
+
+    --theme: #fff;
+    --entry: #fff;
+    --primary: var(--studio-heading);
+    --secondary: var(--studio-muted);
+    --content: var(--studio-text);
+    --main-width: 640px;
+}
+
+/* PaperMod gives list pages a grey background; the old site was white throughout. */
+.list {
+    background: var(--theme);
+}
+
+body,
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Figtree", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--studio-text);
+}
+
+/* ---- Layout: sidebar left, content right (old: logo at 50px, content at 260px) ---- */
+
+@media (min-width: 769px) {
+    body {
+        display: grid;
+        grid-template-columns: 160px minmax(0, var(--main-width));
+        column-gap: 50px;
+        align-items: start;
+        padding: 50px;
+    }
+
+    .sidebar {
+        position: sticky;
+        top: 50px;
+    }
+
+    .main {
+        grid-column: 2;
+        min-height: 0;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* ---- Sidebar ---- */
+
+.sidebar-logo {
+    display: block;
+    width: 140px;
+    margin-bottom: 50px;
+}
+
+.sidebar-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.sidebar-menu-main a {
+    display: inline-block;
+    padding: 3px 0;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 21px;
+    color: var(--studio-nav);
+}
+
+.sidebar-menu-secondary a {
+    display: inline-block;
+    padding: 3px 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--studio-nav);
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    color: var(--studio-nav-current);
+}
+
+.sidebar-copyright {
+    margin: 0;
+    font-size: 11px;
+    color: var(--studio-text);
+}
+
+.sidebar .social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.sidebar .social-icons a {
+    padding: 0;
+    color: var(--studio-heading);
+}
+
+.sidebar .social-icons a svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* ---- Post and page titles, dates ---- */
+
+.post-header {
+    margin: 0 0 20px;
+}
+
+.post-title,
+.page-header h1 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--studio-heading);
+}
+
+.post-meta,
+.entry-footer {
+    margin-top: 8px;
+    font-size: 15px;
+    color: var(--studio-muted);
+}
+
+.post-content {
+    margin: 0 0 40px;
+    color: var(--studio-text);
+}
+
+.post-content p,
+.post-content ul,
+.post-content ol,
+.post-content figure {
+    margin-bottom: 15px;
+}
+
+/* Links in text: navy with no underline, underline on hover (old). */
+.post-content a,
+.entry-content a {
+    color: var(--studio-link);
+    box-shadow: none;
+}
+
+.post-content a:hover {
+    text-decoration: underline;
+}
+
+/* ---- Lists (home page, blog): plain stacked entries instead of cards ---- */
+
+/* PaperMod styles the newest post on the home page as a large, centred
+   "first-entry"; here it looks like every other entry. */
+.first-entry {
+    min-height: 0;
+    justify-content: flex-start;
+    margin: 0 0 60px;
+}
+
+.first-entry .entry-content {
+    margin: 12px 0 0;
+    font-size: 15px;
+    -webkit-line-clamp: 4;
+}
+
+.first-entry .entry-footer {
+    font-size: 15px;
+}
+
+.post-entry {
+    margin-bottom: 60px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+}
+
+.post-entry:active {
+    transform: none;
+}
+
+.entry-header h2 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--studio-heading);
+}
+
+.post-entry:hover .entry-header h2 {
+    color: var(--studio-link);
+}
+
+.entry-content {
+    margin: 12px 0 0;
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--studio-text);
+    -webkit-line-clamp: 4;
+}
+
+.entry-footer {
+    margin-top: 6px;
+}
+
+/* Put the date under the title, as the old site did. */
+.post-entry {
+    display: flex;
+    flex-direction: column;
+}
+
+:is(.post-entry, .first-entry) .entry-header { order: 1; }
+:is(.post-entry, .first-entry) .entry-footer { order: 2; }
+:is(.post-entry, .first-entry) .entry-content { order: 3; }
+
+/* Photos had square corners on the old site. */
+.post-content img {
+    border-radius: 0;
+}
+
+/* ---- Narrow screens: logo and links stacked above the content ---- */
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .sidebar {
+        margin-bottom: 40px;
+    }
+
+    .sidebar-logo {
+        width: 80px;
+        margin-bottom: 20px;
+    }
+
+    .sidebar-nav {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 20px;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 8px;
+    }
+
+    .sidebar-menu-secondary a {
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .main {
+        padding: 0;
+    }
+}

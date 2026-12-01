@@ -3,6 +3,11 @@ languageCode = 'en-us'
 title = 'Sam Grover Studio'
 theme = 'PaperMod'
 
+# Show dates in Portland time, as the Squarespace site did. Post dates in front
+# matter carry an explicit -07:00/-08:00 offset, so this only affects new posts
+# whose dates have no offset.
+timeZone = 'America/Los_Angeles'
+
 # Summary configuration to prevent rendering errors with image-heavy posts
 summaryLength = 50
 hasCJKLanguage = false
@@ -10,26 +15,49 @@ hasCJKLanguage = false
 [permalinks]
   blog = '/blog/:year/:month/:day/:slug/'
 
+# The sidebar shows two groups of links, like the Squarespace site did:
+# `main` first (in bold), then `secondary` (smaller). See layouts/partials/header.html.
 [menu]
   [[menu.main]]
     name = "Apps"
-    url = "/apps"
+    url = "/apps/"
     weight = 1
 
-  [[menu.main]]
+  [[menu.secondary]]
     name = "Studio Blog"
-    url = "/blog"
-    weight = 2
+    url = "/blog/"
+    weight = 1
 
-  [[menu.main]]
+  [[menu.secondary]]
     name = "About"
-    url = "/about"
-    weight = 3
+    url = "/about/"
+    weight = 2
 
 [params]
   author = "Sam Grover"
-  ShowReadingTime = true
+  # The old site was light only, so there is no dark mode or theme toggle.
+  defaultTheme = "light"
+  disableThemeToggle = true
+  # The copyright line lives in the sidebar, so PaperMod's footer is hidden.
+  hideFooter = true
+  sidebarCopyright = "© 2016 Sam Grover"
+  DateFormat = "January 2, 2006"
+  ShowReadingTime = false
   ShowShareButtons = false
   ShowPostNavLinks = true
-  ShowBreadCrumbs = true
+  ShowBreadCrumbs = false
   ShowCodeCopyButtons = true
+
+  # Shown as small icons under the copyright line in the sidebar.
+  [[params.socialIcons]]
+    name = "flickr"
+    url = "https://www.flickr.com/people/samgrover/"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/samgrover"
+  [[params.socialIcons]]
+    name = "mastodon"
+    url = "https://xoxo.zone/@sam"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/samgrover"

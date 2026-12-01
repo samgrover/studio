@@ -1,6 +1,6 @@
 ---
 title: "New version of Mimi Uploader is out 🎉"
-date: "2023-04-20 22:08:20"
+date: "2023-04-20T15:08:20-07:00"
 url: "/blog/2023/4/20/new-version-of-mimi-uploader-is-out-/"
 author: "samgrover@gmail.com"
 ---

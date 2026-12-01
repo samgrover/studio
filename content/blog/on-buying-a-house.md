@@ -1,6 +1,6 @@
 ---
 title: "On buying a house"
-date: "2016-04-16 13:49:02"
+date: "2016-04-16T06:49:02-07:00"
 url: "/blog/2016/04/16/on-buying-a-house/"
 author: "samgrover@gmail.com"
 ---

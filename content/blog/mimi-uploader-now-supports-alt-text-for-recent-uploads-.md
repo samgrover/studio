@@ -1,6 +1,6 @@
 ---
 title: "Mimi Uploader Now Supports Alt Text for Recent Uploads 🎉"
-date: "2022-10-12 20:20:47"
+date: "2022-10-12T13:20:47-07:00"
 url: "/blog/2022/10/12/mimi-uploader-now-supports-alt-text-for-recent-uploads-/"
 author: "samgrover@gmail.com"
 ---

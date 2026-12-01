@@ -1,6 +1,6 @@
 ---
 title: "New version of Mimi Uploader is now available on the App Store"
-date: "2020-09-24 22:18:01"
+date: "2020-09-24T15:18:01-07:00"
 url: "/blog/2020/9/24/new-version-of-mimi-uploader-is-now-available-on-the-app-store/"
 author: "samgrover@gmail.com"
 ---

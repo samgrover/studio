@@ -1,6 +1,6 @@
 ---
 title: "New version of Mimi Uploader with a redesigned upload flow is out 🎉"
-date: "2024-08-11 13:41:14"
+date: "2024-08-11T06:41:14-07:00"
 url: "/blog/2024/8/11/new-version-of-mimi-uploader-with-a-redesigned-upload-flow-is-out-/"
 author: "samgrover@gmail.com"
 ---

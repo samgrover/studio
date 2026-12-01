@@ -1,6 +1,6 @@
 ---
 title: "Some updates on Mimi Uploader"
-date: "2024-12-18 21:00:06"
+date: "2024-12-18T13:00:06-08:00"
 url: "/blog/2024/12/18/some-updates-on-mimi-uploader/"
 author: "samgrover@gmail.com"
 ---

@@ -1,0 +1,32 @@
+{{- /*
+  Sidebar header, replacing PaperMod's top bar. Modelled on the old Squarespace
+  site: logo at top left, then two groups of links (menu.main, then
+  menu.secondary), then the copyright line and social icons.
+  On narrow screens the CSS turns this into a block above the content.
+*/ -}}
+{{- $page := . }}
+<header class="sidebar">
+    <a class="sidebar-logo" href="{{ "" | absURL }}" accesskey="h" title="{{ site.Title }} (Alt + H)">
+        <img src="{{ "logo.png" | absURL }}" alt="{{ site.Title }}" width="140" height="140">
+    </a>
+    <nav class="sidebar-nav" aria-label="Site">
+        {{- range $menu := slice "main" "secondary" }}
+        <ul class="sidebar-menu sidebar-menu-{{ $menu }}">
+            {{- range index site.Menus $menu }}
+            {{- /* A link is current on its own page and any page below it.
+                   The home page lists blog posts, so it counts as the blog. */ -}}
+            {{- $current := or (hasPrefix $page.RelPermalink .URL) (and $page.IsHome (eq .URL "/blog/")) }}
+            <li>
+                <a href="{{ .URL | absLangURL }}" {{- if $current }} class="active" aria-current="page" {{- end }}>{{ .Name }}</a>
+            </li>
+            {{- end }}
+        </ul>
+        {{- end }}
+    </nav>
+    <div class="sidebar-footer">
+        {{- with site.Params.sidebarCopyright }}
+        <p class="sidebar-copyright">{{ . }}</p>
+        {{- end }}
+        {{- partial "social_icons.html" }}
+    </div>
+</header>

@@ -1,6 +1,6 @@
 ---
 title: "Excited about the next version of Mimi Uploader for iOS 14"
-date: "2020-09-08 23:11:48"
+date: "2020-09-08T16:11:48-07:00"
 url: "/blog/2020/9/8/excited-about-the-next-version-of-mimi-uploader-for-ios-14/"
 author: "samgrover@gmail.com"
 ---

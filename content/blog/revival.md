@@ -1,6 +1,6 @@
 ---
 title: "Revival"
-date: "2015-12-30 07:58:56"
+date: "2015-12-29T23:58:56-08:00"
 url: "/blog/2015/12/29/revival/"
 author: "samgrover@gmail.com"
 ---

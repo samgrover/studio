@@ -1,6 +1,6 @@
 ---
 title: "Southern Arizona Foliage"
-date: "2019-01-18 16:58:16"
+date: "2019-01-18T08:58:16-08:00"
 url: "/blog/2019/1/18/southern-arizona-foliage/"
 author: "samgrover@gmail.com"
 ---
