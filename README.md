@@ -28,7 +28,7 @@ The January 4, 2026 export is still current: no content has been added on Square
 - `/apps/mimi/mimi-privacy-policy` - Privacy Policy
 - `/apps/mimi/mimi-terms` - Terms of Service
 
-✓ **117 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
+✓ **108 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
 
 ### Not Migrating to This Site
 

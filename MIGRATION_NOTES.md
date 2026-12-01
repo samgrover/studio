@@ -5,7 +5,7 @@
 ### Initial Migration (January 4, 2026)
 - ✅ Migrated 39 blog posts from Squarespace export
 - ✅ Migrated 4 static pages (Apps listing, Mimi page, About, Privacy, Terms)
-- ✅ Downloaded and migrated 117 images from Squarespace CDN to local hosting (`static/images/`)
+- ✅ Downloaded and migrated 108 images (117 references) from Squarespace CDN to local hosting (`static/images/`)
 - ✅ Set up PaperMod theme (local copy)
 - ✅ Configured Hugo permalinks (`/blog/YYYY/MM/DD/slug/`)
 - ✅ Created custom CSS for image sizing (max-height: 300px, horizontal layout)
@@ -17,7 +17,7 @@
 
 **Repository Stats:**
 - Total size: 177MB
-- Images: 58MB (117 files)
+- Images: 58MB (108 files)
 - GitHub limit headroom: ~83% remaining (well under 1GB recommendation)
 
 ## Photography Pages (Not Migrating Here)
