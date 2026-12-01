@@ -33,5 +33,7 @@ Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo s
 - Build: `hugo` (output in `public/`, which is gitignored). Preview: `hugo server`.
 - Keep original Squarespace URLs working; existing links must not break.
 - Prefer overrides in `layouts/` and `assets/` over editing `themes/PaperMod/` directly.
+- `themes/PaperMod/` must be plain files, with no `.git` folder inside. Until 2026-12-01 it was committed as a bare submodule pointer, so GitHub Actions built the site without a theme and published only the RSS feed. When updating the theme, copy the files in; don't clone into place.
+- Deploys: pushing to `main` runs `.github/workflows/hugo.yml`, which builds with Hugo and publishes to GitHub Pages. Keep its `HUGO_VERSION` in step with the local `hugo version`.
 - Keep `README.md`, `MIGRATION_NOTES.md`, and this file updated as migration phases complete.
 - Repo: `github.com/samgrover/studio`. Images count toward repo size, so keep an eye on it when adding galleries (177 MB as of January 2026).
