@@ -1,18 +1,16 @@
 # CLAUDE.md
 
-<!-- catalog: Hugo static site for samgrover.studio, being migrated off Squarespace (live on GitHub Pages since 2026-12-01; styling pending). -->
+<!-- catalog: Hugo static site for samgrover.studio, live on GitHub Pages since its migration off Squarespace (done 2026-12-01); styling pending. -->
 
-Hugo static site for samgrover.studio, migrated from Squarespace. See `README.md` for status and `MIGRATION_NOTES.md` for details on what remains.
-
-## Deadline
-
-Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo site well before then (target: a few weeks after November 15, 2026). Cancel Squarespace only after DNS has moved and the new site is verified.
+Hugo static site for samgrover.studio, migrated from Squarespace (migration finished 2026-12-01). See `README.md` for status and `MIGRATION_NOTES.md` for details on what remains.
 
 ## Current state (as of 2026-12-01)
 
 - Done: 41 published blog posts, 5 static pages, 108 images in `static/images/` (117 references; some images are used more than once).
 - Live: samgrover.studio is served from GitHub Pages with HTTPS (DNS at Hover moved 2026-12-01; Fastmail email records left unchanged).
-- Next: cancel Squarespace (before 2027-01-15), then theme styling.
+- Squarespace: cancelled by Sam on 2026-12-01, after the live site was verified (all 41 old post URLs load). The account ends 2027-01-15; nothing on samgrover.studio or samgrover.com loads files from Squarespace.
+- Known gap: the old feed URL `/blog?format=rss` can't be served on GitHub Pages (query strings are ignored); the feed is now `/blog/index.xml`.
+- Next: theme styling. The site has no favicon yet (PaperMod's favicon links 404).
 - Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. All 118 B&W and Color photos are already on Flickr (matched 2026-11-15), so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays images are not being migrated.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
 
@@ -26,6 +24,7 @@ Squarespace renews on **January 15, 2027**. The goal is to be live on the Hugo s
 - `layouts/` - empty; put template overrides here rather than editing the theme.
 - `themes/PaperMod/` - local copy of the theme, committed to the repo.
 - `Squarespace-Wordpress-Export-01-04-2026.xml` - source export.
+- `archive/` - text of pages not published here, saved as Markdown: `vania-vananina.md` and `makers-of-color.md` (photo placeholders mark where each photo appeared, with its original filename). Sam has the Vania Vananina photos himself (2026-12-01).
 - `convert_squarespace.py` - converts the export to Hugo Markdown (skips photography pages). Don't re-run it over `content/`: it names files by slug alone (posts sharing a slug overwrite each other), doesn't write `url:`, drops video embeds, and would undo the image rewrites.
 - `migrate_images.py` - downloads Squarespace CDN images and rewrites references.
 

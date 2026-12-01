@@ -4,7 +4,7 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 
 ## Migration Status
 
-**Goal:** Go live on the Hugo site well before the Squarespace renewal on **January 15, 2027**, ideally within a few weeks of November 15, 2026.
+**Migration finished December 1, 2026.** The site is live on GitHub Pages and Squarespace is cancelled (the account ends January 15, 2027).
 
 | Phase | Status |
 |---|---|
@@ -14,7 +14,7 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 | Theme styling | Mostly PaperMod defaults |
 | Hosting / deployment | ✓ Done (December 1, 2026): GitHub Pages via Actions; every push to `main` deploys |
 | DNS cutover | ✓ Done (December 1, 2026): DNS at Hover points to GitHub Pages; HTTPS enforced |
-| Cancel Squarespace | Not done; must happen before January 15, 2027 |
+| Cancel Squarespace | ✓ Done (December 1, 2026); account ends January 15, 2027 |
 
 The January 4, 2026 export is still current: no content has been added on Squarespace since then.
 

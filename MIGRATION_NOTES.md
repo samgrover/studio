@@ -54,6 +54,8 @@ The structure information below is kept for reference. Note that the Vania Vanan
    - Type: E-commerce or information page
    - May be related to photography galleries
 
+**December 1, 2026:** the text of Vania Vananina and Makers of Color is saved in `archive/` as Markdown. Sam has the Vania Vananina photos himself, so nothing else needs saving from Squarespace before cancelling.
+
 ## Navigation Structure
 
 Based on the analysis of the original site, the navigation menu included:
