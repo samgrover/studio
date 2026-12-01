@@ -2,7 +2,7 @@
 title: "On buying a house"
 date: "2016-04-16T06:49:02-07:00"
 url: "/blog/2016/04/16/on-buying-a-house/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 On 11th February in 2015, I decided to buy a house in Portland. At the time I was working on my laptop at Hivolt, a coffee shop in New Orleans. I ordered a cup of pourover coffee named Burundi Buziraguhindwa. The menu described it as “natural sundried, juicy, strawberry, raspberry”. Turned out to be one of the best coffees I’ve ever had. It was the catalyst, because a few minutes later I had made the decision. When I told Jenni about it, she started calling it “magic coffee”. I love her.

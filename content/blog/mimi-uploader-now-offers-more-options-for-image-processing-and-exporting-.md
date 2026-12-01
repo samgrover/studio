@@ -2,7 +2,7 @@
 title: "Mimi Uploader now offers more options for image processing and exporting 🎉"
 date: "2022-09-08T08:10:19-07:00"
 url: "/blog/2022/9/8/mimi-uploader-now-offers-more-options-for-image-processing-and-exporting-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 [![Two side by side screenshots of the new features.](https://samgrover.com/uploads/2022/6e4beabb88.png)](https://samgrover.com/uploads/2022/6e4beabb88.png)

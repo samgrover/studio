@@ -2,7 +2,7 @@
 title: "Recent Uploads on Mimi Uploader"
 date: "2021-05-16T11:04:24-07:00"
 url: "/blog/2021/5/16/recent-uploads-on-mimi-uploader/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 A new version of [Mimi Uploader](https://apps.apple.com/us/app/mimi-uploader/id1484555696) is now out with my favorite new feature in a while. **You can now access your Recent Uploads for reference or export!** 🎉

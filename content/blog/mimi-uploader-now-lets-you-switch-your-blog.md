@@ -2,7 +2,7 @@
 title: "Mimi Uploader now lets you switch your blog"
 date: "2020-10-09T17:01:34-07:00"
 url: "/blog/2020/10/9/mimi-uploader-now-lets-you-switch-your-blog/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 A new version of Mimi Uploader is out and has a feature that many of you have requested: **You can now pick the blog to which you want to upload the images!** 🎉

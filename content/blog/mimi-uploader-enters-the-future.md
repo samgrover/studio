@@ -2,7 +2,7 @@
 title: "Mimi Uploader Enters the Future"
 date: "2024-01-01T09:42:59-08:00"
 url: "/blog/2024/1/1/mimi-uploader-enters-the-future/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 The latest version of Mimi Uploader is out, and with it brings a new alt text generation feature. You can now generate alt text for photos using machine learning (AI)! This is a powerful new feature that should reduce the friction in drafting alt text for your uploads. It's been in beta for a few weeks and [I wrote a detailed description of how it works](https://samgrover.com/2023/12/15/mimi-uploader-enters.html) in case you're curious.

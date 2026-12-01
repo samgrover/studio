@@ -2,7 +2,7 @@
 title: "New version of Mimi Uploader is out 🎉"
 date: "2023-07-17T16:27:27-07:00"
 url: "/blog/2023/7/17/new-version-of-mimi-uploader-is-out-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 The latest version of Mimi Uploader is out. Here's what's new:

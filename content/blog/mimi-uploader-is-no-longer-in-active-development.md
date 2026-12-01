@@ -2,7 +2,7 @@
 title: "Mimi Uploader is no longer in active development"
 date: "2025-03-29T10:54:20-07:00"
 url: "/blog/2025/3/29/mimi-uploader-is-no-longer-in-active-development/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 I have decided to stop development of Mimi Uploader. The current beta will not be released, and there will be no more releases in the future.

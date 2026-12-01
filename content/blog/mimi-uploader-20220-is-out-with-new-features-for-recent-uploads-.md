@@ -2,7 +2,7 @@
 title: "Mimi Uploader 2022.0 is out with new features for Recent Uploads 🎉"
 date: "2022-06-16T16:14:18-07:00"
 url: "/blog/2022/6/16/mimi-uploader-20220-is-out-with-new-features-for-recent-uploads-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 Recent Uploads used to show only the uploads you make from Mimi Uploader. With the new update it will also show uploads made to your Micro.blog account from anywhere else.

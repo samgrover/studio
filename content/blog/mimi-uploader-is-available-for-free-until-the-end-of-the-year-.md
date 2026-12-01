@@ -2,7 +2,7 @@
 title: "Mimi Uploader is available for free 🎉"
 date: "2024-10-19T08:13:46-07:00"
 url: "/blog/2024/10/18/mimi-uploader-is-available-for-free-until-the-end-of-the-year-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 [Mimi Uploader](https://apps.apple.com/us/app/mimi-uploader/id1484555696) is available for free starting today!

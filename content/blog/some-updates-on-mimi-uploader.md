@@ -2,7 +2,7 @@
 title: "Some updates on Mimi Uploader"
 date: "2024-12-18T13:00:06-08:00"
 url: "/blog/2024/12/18/some-updates-on-mimi-uploader/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 I've had a sneaking suspicion that [Mimi Uploader](https://apps.apple.com/us/app/mimi-uploader/id1484555696) does not have the value it once did. That some people, myself included, love it, but for most it is a novelty. I alluded to this [in a post](https://samgrover.com/2023/10/19/the-story-of.html) last year.

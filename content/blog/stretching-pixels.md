@@ -2,7 +2,7 @@
 title: "Stretching Pixels"
 date: "2019-02-26T13:43:27-08:00"
 url: "/blog/2019/2/26/stretching-pixels/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 [![](/images/image-asset.jpg)](https://www.instagram.com/p/wfWxEuEhaP/)

@@ -2,7 +2,7 @@
 title: "Excited about the next version of Mimi Uploader for iOS 14"
 date: "2020-09-08T16:11:48-07:00"
 url: "/blog/2020/9/8/excited-about-the-next-version-of-mimi-uploader-for-ios-14/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 For various reasons, I've not been able to give Mimi the time and attention I'd hoped over the last several months, but I'm actively trying to change that. I'm working on an update that takes a fresh approach to the photo selection flow by utilizing new features coming in iOS 14.

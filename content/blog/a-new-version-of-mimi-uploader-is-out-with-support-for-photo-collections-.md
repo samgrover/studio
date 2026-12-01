@@ -2,7 +2,7 @@
 title: "A new version of Mimi Uploader is out with support for Photo Collections 🎉"
 date: "2024-12-31T07:54:10-08:00"
 url: "/blog/2024/12/31/a-new-version-of-mimi-uploader-is-out-with-support-for-photo-collections-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 As discussed in the [previous post](/blog/2024/12/18/some-updates-on-mimi-uploader/), the feature is only available to subscribers to become a Supporter using the sliding scale in the app.

@@ -2,7 +2,7 @@
 title: "Street Photography, Privacy, and Facebook Face Recognition"
 date: "2018-01-07T17:46:33-08:00"
 url: "/blog/2018/1/6/street-photography-privacy-and-facebook-face-recognition/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 ![](/images/20150604-L1006200-35+mm-Tumblr.jpg)

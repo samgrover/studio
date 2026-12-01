@@ -2,7 +2,7 @@
 title: "Southern Arizona Foliage"
 date: "2019-01-18T08:58:16-08:00"
 url: "/blog/2019/1/18/southern-arizona-foliage/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 Photos of foliage in southern Arizona taken during a trip in November, 2018.

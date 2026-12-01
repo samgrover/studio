@@ -2,7 +2,7 @@
 title: "A Roll of Film"
 date: "2017-12-06T19:53:25-08:00"
 url: "/blog/2017/12/6/a-roll-of-film/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 It has been a few years since I used a roll of 35mm film. I think the last time was in Spring 2013. Before that it was my preferred medium for photography for almost a decade.

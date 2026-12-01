@@ -2,7 +2,7 @@
 title: "A new version of Mimi Uploader is out with even more support for Photo Collections 🎉"
 date: "2025-01-11T18:50:04-08:00"
 url: "/blog/2025/1/11/a-new-version-of-mimi-uploader-is-out-with-even-more-support-for-photo-collections-/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 The previous release had the ability to see your list of collections. This new one adds the following features:

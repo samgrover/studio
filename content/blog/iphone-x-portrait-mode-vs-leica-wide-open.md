@@ -2,7 +2,7 @@
 title: "iPhone X Portrait Mode vs Leica Wide Open"
 date: "2017-12-12T12:47:44-08:00"
 url: "/blog/2017/12/12/iphone-x-portrait-mode-vs-leica-wide-open/"
-author: "samgrover@gmail.com"
+author: "Sam Grover"
 ---
 
 When the iPhone X was announced, I was quite excited about it for a few reasons: the dual cameras, the OLED screen, and the smaller than Plus form factor. Ever since Apple introduced iPhone models with dual cameras, I've wanted one, but I just didn't want the added bulk of the Plus models that had that capability.
