@@ -16,7 +16,3 @@ This release has been a long time coming. Working on this app is another one of 
 If you find Mimi useful, please let others know, and [leave a rating and/or review](https://apps.apple.com/us/app/mimi-uploader/id1484555696). It is very much appreciated.
 
 Thank you for your support 😊
-
-* * *
-
-Images uploaded using [Mimi](https://apps.apple.com/us/app/mimi-uploader/id1484555696).

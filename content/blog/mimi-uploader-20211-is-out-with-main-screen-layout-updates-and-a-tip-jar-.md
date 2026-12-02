@@ -18,7 +18,3 @@ This version also features a new button on the main screen in the toolbar at the
 Also in this update is a new Tip Jar in the Settings screen. Mimi Uploader has always been offered at a one-time fixed price. The addition of new features and all upkeep is complimentary, so any tips to support that effort are greatly appreciated.
 
 Thank you for your support! 😊
-
-* * *
-
-Images uploaded using [Mimi](https://apps.apple.com/us/app/mimi-uploader/id1484555696).
