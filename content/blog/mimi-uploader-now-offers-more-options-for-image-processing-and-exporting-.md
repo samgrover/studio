@@ -5,7 +5,7 @@ url: "/blog/2022/9/8/mimi-uploader-now-offers-more-options-for-image-processing-
 author: "Sam Grover"
 ---
 
-[![Two side by side screenshots of the new features.](https://samgrover.com/uploads/2022/6e4beabb88.png)](https://samgrover.com/uploads/2022/6e4beabb88.png)
+[![Two side by side screenshots of the new features.](/images/6e4beabb88.png)](/images/6e4beabb88.png)
 
   * You can now change the size of images you upload to any size you like. You can also change the JPG compression quality. These features can be found in the redesigned Image preferences screen in Settings -> Image.
   * Export preferences have a new option to wrap exported images in links to themselves. Find it in Settings -> Export.

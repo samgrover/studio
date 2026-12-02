@@ -31,7 +31,7 @@ The January 4, 2026 export is still current: no content has been added on Square
 
 ✓ **108 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
 
-On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain.
+On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain. Then 8 Mimi screenshots that older posts loaded from samgrover.com/uploads/ (Micro.blog paths, broken since samgrover.com left Micro.blog) were copied from samgrover.micro.blog/uploads/ into `static/images/` (18 images).
 
 ### Not Migrating to This Site
 

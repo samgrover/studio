@@ -11,7 +11,7 @@ Mimi is primarily a batch uploader and that is my favorite way of using it. I li
 
 The other uploads to a Micro.blog account are only accessible as individual images and are shown inline with the sets of Mimi uploads in the same reverse chronological list. A badge is used to indicate one type or another. There are other minor UI differences between the two types in the list, e.g. Mimi uploads shows a count of images. On the top right is a filter button that lets you filter for one type or another, if you choose to do so. The screenshots below show the new interface.
 
-[![Screenshots showing interface changes described above.](https://samgrover.com/uploads/2022/39c018e6a5.png)](https://samgrover.com/uploads/2022/39c018e6a5.png)
+[![Screenshots showing interface changes described above.](/images/39c018e6a5.png)](/images/39c018e6a5.png)
 
 Exporting still works the same way with a right swipe. Sets of uploads made from Mimi can still be deleted with a left swipe. As always this only deletes the batch from Mimi and doesn't affect the uploaded images. Other uploads don't offer the deletion because they are representing the images on Micro.blog and not an uploaded set.
 

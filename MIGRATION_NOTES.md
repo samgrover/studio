@@ -119,4 +119,4 @@ Based on the analysis of the original site, the navigation menu included:
 
 ## Products-only focus (2026-12-01)
 
-On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain. Squarespace had saved 18 untitled photos under one name, `image-asset.jpeg`, and the conversion kept only one file for all of them; every post that used it was among those removed.
+On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain. Then 8 Mimi screenshots that older posts loaded from samgrover.com/uploads/ (Micro.blog paths, broken since samgrover.com left Micro.blog) were copied from samgrover.micro.blog/uploads/ into `static/images/` (18 images). Squarespace had saved 18 untitled photos under one name, `image-asset.jpeg`, and the conversion kept only one file for all of them; every post that used it was among those removed.

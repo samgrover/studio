@@ -5,7 +5,7 @@ url: "/blog/2022/10/12/mimi-uploader-now-supports-alt-text-for-recent-uploads-/"
 author: "Sam Grover"
 ---
 
-[![Screenshots of the recent uploads screen showing the new layout and filters alongside the all new alt text editor screen.](https://samgrover.com/uploads/2022/0e99039e92.png)](https://samgrover.com/uploads/2022/0e99039e92.png)
+[![Screenshots of the recent uploads screen showing the new layout and filters alongside the all new alt text editor screen.](/images/0e99039e92.png)](/images/0e99039e92.png)
 
 You can now write alt text for any image in Recent Uploads. Tap on an image. Write the text. Hit Save. This is attached to the export snippet at the time of export.
 

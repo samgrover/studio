@@ -7,7 +7,7 @@ author: "Sam Grover"
 
 A new version of [Mimi Uploader](https://apps.apple.com/us/app/mimi-uploader/id1484555696) is now out with my favorite new feature in a while. **You can now access your Recent Uploads for reference or export!** 🎉
 
-[![](https://samgrover.com/uploads/2021/5627108d83.png)](https://samgrover.com/uploads/2021/5627108d83.png)
+[![](/images/5627108d83.png)](/images/5627108d83.png)
 
 Recent Uploads can be accessed by the icon on the top left of the main screen. Once in there, you can see a list of your ten most recent uploads sessions. Each of those can be independently exported to get the URLs in Markdown or HTML. Now if you miss exporting right after an upload, or somehow lose the exported text, you can still get to it later. I hope you enjoy this feature and find it useful like I do.
 
