@@ -4,6 +4,10 @@
 
 Hugo static site for samgrover.studio, migrated from Squarespace (migration finished 2026-12-01). See `README.md` for status and `MIGRATION_NOTES.md` for details on what remains.
 
+## Purpose (decided 2026-12-01)
+
+samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and future products, and posts about them. Photography and personal posts don't belong here. They are being moved to samgrover.com (tracked in `~/Projects/samgroverdotcom/CLAUDE.md` under "Photography posts from samgrover.studio"). Old studio URLs of moved posts are allowed to break; no redirects (Sam, 2026-12-01). The photography paragraph was removed from the About page on 2026-12-01.
+
 ## Current state (as of 2026-12-01)
 
 - Done: 41 published blog posts, 5 static pages, 108 images in `static/images/` (117 references; some images are used more than once).
