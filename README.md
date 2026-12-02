@@ -20,7 +20,7 @@ The January 4, 2026 export is still current: no content has been added on Square
 
 ### What's Been Migrated
 
-✓ **41 blog posts** - Every published post, each at its exact original Squarespace URL (set with `url:` in front matter, e.g. `/blog/2017/12/6/a-roll-of-film/`)
+✓ **41 blog posts** - Every published post, each at its exact original Squarespace URL (set with `url:` in front matter, e.g. `/blog/2023/4/20/new-version-of-mimi-uploader-is-out-/`)
 
 ✓ **5 static pages:**
 - `/apps` - Apps listing page
@@ -30,6 +30,8 @@ The January 4, 2026 export is still current: no content has been added on Square
 - `/apps/mimi/mimi-terms` - Terms of Service
 
 ✓ **108 images** - Downloaded from the Squarespace CDN into `static/images/`. No content references the CDN anymore.
+
+On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain.
 
 ### Not Migrating to This Site
 

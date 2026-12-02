@@ -6,11 +6,12 @@ Hugo static site for samgrover.studio, migrated from Squarespace (migration fini
 
 ## Purpose (decided 2026-12-01)
 
-samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and future products, and posts about them. Photography and personal posts don't belong here. They are being moved to samgrover.com (tracked in `~/Projects/samgroverdotcom/CLAUDE.md` under "Photography posts from samgrover.studio"). Old studio URLs of moved posts are allowed to break; no redirects (Sam, 2026-12-01). The photography paragraph was removed from the About page on 2026-12-01.
+samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and future products, and posts about them. Photography and personal posts don't belong here. They were moved to samgrover.com (tracked in `~/Projects/samgroverdotcom/CLAUDE.md` under "Photography posts from samgrover.studio"). Old studio URLs of moved posts are allowed to break; no redirects (Sam, 2026-12-01). The photography paragraph was removed from the About page on 2026-12-01.
 
 ## Current state (as of 2026-12-01)
 
 - Done: 41 published blog posts, 5 static pages, 108 images in `static/images/` (117 references; some images are used more than once).
+- On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain.
 - Live: samgrover.studio is served from GitHub Pages with HTTPS (DNS at Hover moved 2026-12-01; Fastmail email records left unchanged).
 - Squarespace: cancelled by Sam on 2026-12-01, after the live site was verified (all 41 old post URLs load). The account ends 2027-01-15; nothing on samgrover.studio or samgrover.com loads files from Squarespace.
 - Known gap: the old feed URL `/blog?format=rss` can't be served on GitHub Pages (query strings are ignored); the feed is now `/blog/index.xml`.
@@ -22,7 +23,7 @@ samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and fut
 ## Layout
 
 - `hugo.toml` - site config, menu, and permalinks (`/blog/:year/:month/:day/:slug/`, used only by new posts).
-- Every migrated post has a `url:` field holding its exact Squarespace path, which uses unpadded month and day (`/blog/2017/12/6/a-roll-of-film/`). Don't remove these; they keep old links working. Link between posts using those paths.
+- Every migrated post has a `url:` field holding its exact Squarespace path, which uses unpadded month and day (`/blog/2023/4/20/new-version-of-mimi-uploader-is-out-/`). Don't remove these; they keep old links working. Link between posts using those paths.
 - `content/` - Markdown content. `apps.md` is the apps listing; `apps/mimi.md` is the Mimi page.
 - `static/images/` - images downloaded from Squarespace.
 - `assets/css/extended/studio.css` - the site design (started 2026-12-01), modelled on the old Squarespace site: fixed left sidebar with logo, two link groups, copyright and social icons, beside a 640px text column; Squarespace's colours; light mode only. `custom.css` holds the older image-sizing rules.

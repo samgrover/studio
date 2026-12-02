@@ -100,7 +100,7 @@ Based on the analysis of the original site, the navigation menu included:
 ## Content Statistics
 
 **Migrated:**
-- 41 blog posts, each at its exact Squarespace URL via `url:` front matter (Squarespace used unpadded month/day, e.g. `/blog/2017/12/6/...`)
+- 41 blog posts (23 after the Dec 1 removal below), each at its exact Squarespace URL via `url:` front matter (Squarespace used unpadded month/day, e.g. `/blog/2017/12/6/...`)
 - 5 static pages:
   - `/apps` - Apps listing page
   - `/apps/mimi` - Mimi Uploader product page
@@ -116,3 +116,7 @@ Based on the analysis of the original site, the navigation menu included:
 - 42 posts
 - 11 pages
 - 124 attachments (images)
+
+## Products-only focus (2026-12-01)
+
+On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain. Squarespace had saved 18 untitled photos under one name, `image-asset.jpeg`, and the conversion kept only one file for all of them; every post that used it was among those removed.
