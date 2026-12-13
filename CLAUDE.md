@@ -10,7 +10,7 @@ samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and fut
 
 ## Current state (as of 2026-12-01)
 
-- Done: 41 published blog posts, 5 static pages, 108 images in `static/images/` (117 references; some images are used more than once).
+- Done: 41 published blog posts (23 after the removal below), 5 static pages, 108 images in `static/images/` (117 references; some images are used more than once).
 - On 2026-12-01 the 18 photography and personal posts, and the 98 images only they used, were removed (moved to samgrover.com; old URLs not redirected, Sam's choice). 23 posts and 10 images remain. Then 8 Mimi screenshots that older posts loaded from samgrover.com/uploads/ (Micro.blog paths, broken since samgrover.com left Micro.blog) were copied from samgrover.micro.blog/uploads/ into `static/images/` (18 images).
 - Live: samgrover.studio is served from GitHub Pages with HTTPS (DNS at Hover moved 2026-12-01; Fastmail email records left unchanged).
 - Squarespace: cancelled by Sam on 2026-12-01, after the live site was verified (all 41 old post URLs load). The account ends 2027-01-15; nothing on samgrover.studio or samgrover.com loads files from Squarespace.
@@ -19,6 +19,14 @@ samgrover.studio is about Sam's products: apps (currently Mimi Uploader) and fut
 - Favicon (added 2026-12-01): the Squarespace-era logo. Source is `static/logo.png` (332 px), which is also the sidebar logo; `static/favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png` and `apple-touch-icon.png` are generated from it. Regenerate all four if the logo changes. PaperMod also links `safari-pinned-tab.svg`, which doesn't exist (it would need a single-colour vector version of the logo).
 - Photography pages (Black & White, Color, Photo Essays, Vania Vananina, Makers of Color, Prints for Sale) are **not** being migrated here. Sam decided on 2026-11-15 to move them to samgrover.com; that work is tracked in `~/Projects/samgroverdotcom/CLAUDE.md`. All 118 B&W and Color photos are already on Flickr (matched 2026-11-15), so nothing needs saving from Squarespace for them. Vania Vananina, Makers of Color and Photo Essays images are not being migrated.
 - The January 4, 2026 export is still current; Sam confirmed no new content was added on Squarespace since.
+
+## To-do (as of 2026-12-13, in priority order)
+
+1. **Styling** (next, high priority): the first pass from 2026-12-01 is a starting point, not the final design.
+2. **Delete the Squarespace site** by **2027-01-01**, two weeks before the subscription ends (2027-01-15). The account is already cancelled; this removes the site itself. Nothing on either site loads from Squarespace, and the January 4, 2026 export is in this repo.
+3. **`safari-pinned-tab.svg`** (low priority): PaperMod links to it, but it needs a single-colour vector version of the logo in `static/`.
+
+Done: hosting and deployment (GitHub Pages, 2026-12-01).
 
 ## Layout
 

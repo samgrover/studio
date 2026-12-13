@@ -11,7 +11,7 @@ This is the Hugo-based static site for samgrover.studio, migrated from Squarespa
 | Blog posts and static pages | ✓ Done (January 4, 2026) |
 | Images moved off Squarespace CDN | ✓ Done (January 4, 2026) |
 | Photography pages | Not migrating here; moving to samgrover.com |
-| Theme styling | Mostly PaperMod defaults |
+| Theme styling | First pass done (December 1, 2026); full styling is the next priority |
 | Hosting / deployment | ✓ Done (December 1, 2026): GitHub Pages via Actions; every push to `main` deploys |
 | DNS cutover | ✓ Done (December 1, 2026): DNS at Hover points to GitHub Pages; HTTPS enforced |
 | Cancel Squarespace | ✓ Done (December 1, 2026); account ends January 15, 2027 |
@@ -20,7 +20,7 @@ The January 4, 2026 export is still current: no content has been added on Square
 
 ### What's Been Migrated
 
-✓ **41 blog posts** - Every published post, each at its exact original Squarespace URL (set with `url:` in front matter, e.g. `/blog/2023/4/20/new-version-of-mimi-uploader-is-out-/`)
+✓ **41 blog posts** (23 remain after the December 1, 2026 removal below) - Every published post, each at its exact original Squarespace URL (set with `url:` in front matter, e.g. `/blog/2023/4/20/new-version-of-mimi-uploader-is-out-/`)
 
 ✓ **5 static pages:**
 - `/apps` - Apps listing page
@@ -98,12 +98,13 @@ Static files will be generated in `public/` directory.
 
 ## Next Steps
 
-- [ ] Customize theme styling to match brand
-- [ ] Set up deployment (Netlify/Cloudflare Pages/GitHub Pages)
-- [ ] Configure domain DNS (currently points to Squarespace)
-- [ ] Cancel Squarespace before the January 15, 2027 renewal, once the new site is live
+In priority order:
+
+- [ ] Finish the site styling. A first pass (December 1, 2026) copied the old Squarespace look; the full design is the next high-priority item
+- [ ] Delete the Squarespace site by **January 1, 2027**, two weeks before the subscription ends on January 15, 2027 (the account is already cancelled)
+- [ ] Add `static/safari-pinned-tab.svg`, a single-colour vector version of the logo. PaperMod links to it but it doesn't exist yet (low priority)
 
 ## Notes
 
 - All original URLs are preserved to avoid breaking existing links
-- Theme and CSS are mostly defaults; customization planned
+- Styling has a first pass (`assets/css/extended/studio.css`); the full design is still to do
