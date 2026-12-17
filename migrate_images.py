@@ -184,7 +184,7 @@ if __name__ == '__main__':
 # - Local hosting ensures images remain available after Squarespace migration
 # - Preserves all image references across blog posts and static pages
 #
-# User instructions followed:
+# Style:
 # - Uses uv with inline dependencies (requests)
 # - Includes type hints throughout
 # - Uses modern Python features (pathlib, type annotations)
